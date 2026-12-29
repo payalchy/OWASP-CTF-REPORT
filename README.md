@@ -62,6 +62,7 @@ Learning Outcomes
 - Practiced documenting findings and recommending defensive controls.
 Responsible Disclosure and Publication Note
 This is a CTF learning write-up, not a report of a real-world penetration test. Publish it only if the challenge owner permits disclosure. Remove organization-specific details and evidence before making the repository public.
+
 Author
 Payal Chaudhary
 GitHub: https://github.com/payalchy
